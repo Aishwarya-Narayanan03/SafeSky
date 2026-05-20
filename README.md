@@ -56,12 +56,3 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Support
-
-For support, please open an issue in the GitHub repository or contact our support team.
-
-## Acknowledgments
-
-- Thanks to all contributors who have helped make SafeSky better
-- Special thanks to the child psychology experts who provided guidance
-- Gratitude to the families who participated in our beta testing# SafeSky
